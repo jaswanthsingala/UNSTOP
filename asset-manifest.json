@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/UNSTOP/static/css/main.a4540101.css",
+    "main.js": "/UNSTOP/static/js/main.ad735be9.js",
+    "static/media/astronaut.png": "/UNSTOP/static/media/astronaut.6d38f4b4483a4c631912.png",
+    "static/media/mars.png": "/UNSTOP/static/media/mars.b351f9e90af34d27f445.png",
+    "static/media/rocket.png": "/UNSTOP/static/media/rocket.d7a8152547087c581a98.png",
+    "index.html": "/UNSTOP/index.html",
+    "main.a4540101.css.map": "/UNSTOP/static/css/main.a4540101.css.map",
+    "main.ad735be9.js.map": "/UNSTOP/static/js/main.ad735be9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a4540101.css",
+    "static/js/main.ad735be9.js"
+  ]
+}
